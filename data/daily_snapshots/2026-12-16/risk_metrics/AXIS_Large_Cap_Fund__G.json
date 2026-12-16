@@ -8,9 +8,9 @@
     "1y": "6.07",
     "3y": "8.96",
     "5y": "7.48",
-    "cat_avg_1y": "2.94",
-    "cat_avg_3y": "9.41",
-    "cat_avg_5y": "10.48",
+    "cat_avg_1y": "2.78",
+    "cat_avg_3y": "8.89",
+    "cat_avg_5y": "10.38",
     "cat_min_1y": "-19.71",
     "cat_max_1y": "50.25",
     "cat_min_3y": "0.16",
@@ -26,11 +26,11 @@
       }
     },
     "3y_color": {
-      "str": "Below Average",
+      "str": "Above Average",
       "color": {
-        "color1": "#FD8D10",
-        "color2": "#DB3635",
-        "strColor": "#E95B26"
+        "color1": "#9EC000",
+        "color2": "#01A120",
+        "strColor": "#53B210"
       }
     },
     "5y_color": {
