@@ -1,0 +1,283 @@
+{
+  "summary": {
+    "asset_alloc": {
+      "equity_alloc": "98.35",
+      "bond_alloc": "0.00",
+      "cash_alloc": "1.65",
+      "other_alloc": "0.00",
+      "colorCodes": {
+        "equity_alloc": "#007BCC",
+        "bond_alloc": "#04BA71",
+        "cash_alloc": "#00008B",
+        "other_alloc": "#C966D8"
+      }
+    },
+    "market_cap_weightage": {
+      "large_cap": 84.35,
+      "mid_cap": 9.11,
+      "small_cap": 2.46,
+      "others_cap": 4.08,
+      "colorCodes": {
+        "large_cap": "#007BCC",
+        "mid_cap": "#04BA71",
+        "small_cap": "#00008B",
+        "others_cap": "#C966D8"
+      }
+    },
+    "concentration": {
+      "number_of_holding": 38,
+      "avg_market_cap": "\u20b94,10,953.36 Cr",
+      "top_10_stk_wt": "53.11",
+      "top_5_stk_wt": "34.70",
+      "top_3_sector_wt": "68.10"
+    }
+  },
+  "holdings": [
+    {
+      "name": "HDFC Bank Ltd",
+      "sector": "",
+      "value": 1967175000.0,
+      "weighting": 10.07
+    },
+    {
+      "name": "ICICI Bank Ltd",
+      "sector": "",
+      "value": 1937865000.0,
+      "weighting": 9.92
+    },
+    {
+      "name": "Reliance Industries Ltd",
+      "sector": "",
+      "value": 1106720000.0,
+      "weighting": 5.66
+    },
+    {
+      "name": "Eternal Ltd",
+      "sector": "",
+      "value": 954500000.0,
+      "weighting": 4.88
+    },
+    {
+      "name": "State Bank of India",
+      "sector": "",
+      "value": 815150000.0,
+      "weighting": 4.17
+    },
+    {
+      "name": "Larsen & Toubro Ltd",
+      "sector": "",
+      "value": 756000000.0,
+      "weighting": 3.87
+    },
+    {
+      "name": "Shriram Finance Ltd",
+      "sector": "",
+      "value": 751520000.0,
+      "weighting": 3.85
+    },
+    {
+      "name": "Bharti Airtel Ltd",
+      "sector": "",
+      "value": 751205000.0,
+      "weighting": 3.84
+    },
+    {
+      "name": "Axis Bank Ltd",
+      "sector": "",
+      "value": 695500000.0,
+      "weighting": 3.56
+    },
+    {
+      "name": "Sterlite Technologies Ltd",
+      "sector": "",
+      "value": 643000000.0,
+      "weighting": 3.29
+    },
+    {
+      "name": "InterGlobe Aviation Ltd",
+      "sector": "",
+      "value": 620851000.0,
+      "weighting": 3.18
+    },
+    {
+      "name": "Bajaj Finance Ltd",
+      "sector": "",
+      "value": 548725000.0,
+      "weighting": 2.81
+    },
+    {
+      "name": "Apollo Hospitals Enterprise Ltd",
+      "sector": "",
+      "value": 500170000.0,
+      "weighting": 2.56
+    },
+    {
+      "name": "Tata Motors Ltd",
+      "sector": "",
+      "value": 471900000.0,
+      "weighting": 2.41
+    },
+    {
+      "name": "ITC Ltd",
+      "sector": "",
+      "value": 465825000.0,
+      "weighting": 2.38
+    },
+    {
+      "name": "TVS Motor Co Ltd",
+      "sector": "",
+      "value": 461390000.0,
+      "weighting": 2.36
+    },
+    {
+      "name": "Mahindra & Mahindra Ltd",
+      "sector": "",
+      "value": 437500000.0,
+      "weighting": 2.24
+    },
+    {
+      "name": "Polycab India Ltd",
+      "sector": "",
+      "value": 417505000.0,
+      "weighting": 2.14
+    },
+    {
+      "name": "Mankind Pharma Ltd",
+      "sector": "",
+      "value": 409500000.0,
+      "weighting": 2.1
+    },
+    {
+      "name": "Titan Co Ltd",
+      "sector": "",
+      "value": 400775000.0,
+      "weighting": 2.05
+    },
+    {
+      "name": "Treps",
+      "sector": "",
+      "value": 389314000.0,
+      "weighting": 1.99
+    },
+    {
+      "name": "UltraTech Cement Ltd",
+      "sector": "",
+      "value": 384510000.0,
+      "weighting": 1.97
+    },
+    {
+      "name": "Tech Mahindra Ltd",
+      "sector": "",
+      "value": 380200000.0,
+      "weighting": 1.95
+    },
+    {
+      "name": "HCL Technologies Ltd",
+      "sector": "",
+      "value": 358700000.0,
+      "weighting": 1.84
+    },
+    {
+      "name": "Infosys Ltd",
+      "sector": "",
+      "value": 355320000.0,
+      "weighting": 1.82
+    },
+    {
+      "name": "National Stock Exchange of India Ltd",
+      "sector": "",
+      "value": 311810000.0,
+      "weighting": 1.6
+    },
+    {
+      "name": "Voltas Ltd",
+      "sector": "",
+      "value": 290975000.0,
+      "weighting": 1.49
+    },
+    {
+      "name": "Swiggy Ltd",
+      "sector": "",
+      "value": 267810000.0,
+      "weighting": 1.37
+    },
+    {
+      "name": "FSN E-Commerce Ventures Ltd",
+      "sector": "",
+      "value": 253365000.0,
+      "weighting": 1.3
+    },
+    {
+      "name": "Trent Ltd",
+      "sector": "",
+      "value": 223358000.0,
+      "weighting": 1.14
+    },
+    {
+      "name": "NTPC Ltd",
+      "sector": "",
+      "value": 217978000.0,
+      "weighting": 1.12
+    },
+    {
+      "name": "Blue Star Ltd",
+      "sector": "",
+      "value": 210720000.0,
+      "weighting": 1.08
+    },
+    {
+      "name": "United Spirits Ltd",
+      "sector": "",
+      "value": 191750000.0,
+      "weighting": 0.98
+    },
+    {
+      "name": "SBI Life Insurance Co Ltd",
+      "sector": "",
+      "value": 188700000.0,
+      "weighting": 0.97
+    },
+    {
+      "name": "Billionbrains Garage Ventures Ltd",
+      "sector": "",
+      "value": 168330000.0,
+      "weighting": 0.86
+    },
+    {
+      "name": "Meesho Ltd",
+      "sector": "",
+      "value": 157086000.0,
+      "weighting": 0.8
+    },
+    {
+      "name": "Sun Pharmaceuticals Industries Ltd",
+      "sector": "",
+      "value": 147750000.0,
+      "weighting": 0.76
+    },
+    {
+      "name": "Net Current Assets (Including Cash & Bank Balances)",
+      "sector": "",
+      "value": -67169000.0,
+      "weighting": 0.34
+    },
+    {
+      "name": "Delhivery Ltd",
+      "sector": "",
+      "value": 0.0,
+      "weighting": 0.0
+    },
+    {
+      "name": "Tata Consumer Products Ltd",
+      "sector": "",
+      "value": 0.0,
+      "weighting": 0.0
+    },
+    {
+      "name": "SBI Funds Management Ltd",
+      "sector": "",
+      "value": 0.0,
+      "weighting": 0.0
+    }
+  ]
+}
