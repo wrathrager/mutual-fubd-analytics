@@ -1,0 +1,247 @@
+{
+  "summary": {
+    "asset_alloc": {
+      "equity_alloc": "96.19",
+      "bond_alloc": "0.00",
+      "cash_alloc": "3.81",
+      "other_alloc": "0.00",
+      "colorCodes": {
+        "equity_alloc": "#007BCC",
+        "bond_alloc": "#04BA71",
+        "cash_alloc": "#00008B",
+        "other_alloc": "#C966D8"
+      }
+    },
+    "market_cap_weightage": {
+      "large_cap": 83.28,
+      "mid_cap": 10.13,
+      "small_cap": 0,
+      "others_cap": 6.59,
+      "colorCodes": {
+        "large_cap": "#007BCC",
+        "mid_cap": "#04BA71",
+        "small_cap": "#00008B",
+        "others_cap": "#C966D8"
+      }
+    },
+    "concentration": {
+      "number_of_holding": 32,
+      "avg_market_cap": "\u20b94,50,420.65 Cr",
+      "top_10_stk_wt": "51.78",
+      "top_5_stk_wt": "33.22",
+      "top_3_sector_wt": "62.34"
+    }
+  },
+  "holdings": [
+    {
+      "name": "HDFC Bank Ltd",
+      "sector": "",
+      "value": 1607964470.0,
+      "weighting": 9.12
+    },
+    {
+      "name": "ICICI Bank Ltd",
+      "sector": "",
+      "value": 1454428350.0,
+      "weighting": 8.25
+    },
+    {
+      "name": "Reliance Industries Ltd",
+      "sector": "",
+      "value": 1176273200.0,
+      "weighting": 6.67
+    },
+    {
+      "name": "Bharti Airtel Ltd",
+      "sector": "",
+      "value": 921616930.0,
+      "weighting": 5.23
+    },
+    {
+      "name": "DLF Ltd",
+      "sector": "",
+      "value": 694665720.0,
+      "weighting": 3.94
+    },
+    {
+      "name": "Grasim Industries Ltd",
+      "sector": "",
+      "value": 681977930.0,
+      "weighting": 3.87
+    },
+    {
+      "name": "Divi's Laboratories Ltd",
+      "sector": "",
+      "value": 660084970.0,
+      "weighting": 3.75
+    },
+    {
+      "name": "State Bank of India",
+      "sector": "",
+      "value": 650747050.0,
+      "weighting": 3.69
+    },
+    {
+      "name": "Tata Consultancy Services Ltd",
+      "sector": "",
+      "value": 643138670.0,
+      "weighting": 3.65
+    },
+    {
+      "name": "Eternal Ltd",
+      "sector": "",
+      "value": 635361780.0,
+      "weighting": 3.61
+    },
+    {
+      "name": "Larsen & Toubro Ltd",
+      "sector": "",
+      "value": 616547400.0,
+      "weighting": 3.5
+    },
+    {
+      "name": "Kotak Mahindra Bank Ltd",
+      "sector": "",
+      "value": 611171290.0,
+      "weighting": 3.47
+    },
+    {
+      "name": "Indian Hotels Co Ltd",
+      "sector": "",
+      "value": 598479870.0,
+      "weighting": 3.4
+    },
+    {
+      "name": "LG Electronics India Ltd",
+      "sector": "",
+      "value": 554656090.0,
+      "weighting": 3.15
+    },
+    {
+      "name": "SBI Funds Management Ltd",
+      "sector": "",
+      "value": 490567880.0,
+      "weighting": 2.78
+    },
+    {
+      "name": "SBI Life Insurance Co Ltd",
+      "sector": "",
+      "value": 446528360.0,
+      "weighting": 2.53
+    },
+    {
+      "name": "Clearing Corporation Of India Ltd",
+      "sector": "",
+      "value": 438682360.0,
+      "weighting": 2.49
+    },
+    {
+      "name": "Trent Ltd",
+      "sector": "",
+      "value": 435934280.0,
+      "weighting": 2.47
+    },
+    {
+      "name": "TVS Motor Co Ltd",
+      "sector": "",
+      "value": 396832310.0,
+      "weighting": 2.25
+    },
+    {
+      "name": "Vedanta Aluminium Metal Ltd",
+      "sector": "",
+      "value": 391695990.0,
+      "weighting": 2.22
+    },
+    {
+      "name": "Tech Mahindra Ltd",
+      "sector": "",
+      "value": 355642880.0,
+      "weighting": 2.02
+    },
+    {
+      "name": "Bajaj Finance Ltd",
+      "sector": "",
+      "value": 348613770.0,
+      "weighting": 1.98
+    },
+    {
+      "name": "Titan Co Ltd",
+      "sector": "",
+      "value": 339480000.0,
+      "weighting": 1.93
+    },
+    {
+      "name": "United Spirits Ltd",
+      "sector": "",
+      "value": 334999050.0,
+      "weighting": 1.9
+    },
+    {
+      "name": "Hyundai Motor India Ltd",
+      "sector": "",
+      "value": 307301720.0,
+      "weighting": 1.74
+    },
+    {
+      "name": "Bajaj Housing Finance Ltd",
+      "sector": "",
+      "value": 296470830.0,
+      "weighting": 1.68
+    },
+    {
+      "name": "Bajaj Auto Ltd",
+      "sector": "",
+      "value": 285440800.0,
+      "weighting": 1.62
+    },
+    {
+      "name": "Tata Steel Ltd",
+      "sector": "",
+      "value": 271042020.0,
+      "weighting": 1.54
+    },
+    {
+      "name": "Infosys Ltd",
+      "sector": "",
+      "value": 265550770.0,
+      "weighting": 1.51
+    },
+    {
+      "name": "Samvardhana Motherson International Ltd",
+      "sector": "",
+      "value": 261672830.0,
+      "weighting": 1.48
+    },
+    {
+      "name": "Net Receivables / (Payables)",
+      "sector": "",
+      "value": 231919500.0,
+      "weighting": 1.32
+    },
+    {
+      "name": "Asian Paints Ltd",
+      "sector": "",
+      "value": 218126930.0,
+      "weighting": 1.24
+    },
+    {
+      "name": "Sun Pharmaceuticals Industries Ltd",
+      "sector": "",
+      "value": 0.0,
+      "weighting": 0.0
+    },
+    {
+      "name": "Coal India Ltd",
+      "sector": "",
+      "value": 0.0,
+      "weighting": 0.0
+    },
+    {
+      "name": "Apollo Hospitals Enterprise Ltd",
+      "sector": "",
+      "value": 0.0,
+      "weighting": 0.0
+    }
+  ]
+}
