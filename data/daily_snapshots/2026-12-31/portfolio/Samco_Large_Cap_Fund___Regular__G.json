@@ -1,0 +1,295 @@
+{
+  "summary": {
+    "asset_alloc": {
+      "equity_alloc": "84.77",
+      "bond_alloc": "0.00",
+      "cash_alloc": "15.23",
+      "other_alloc": "0.00",
+      "colorCodes": {
+        "equity_alloc": "#007BCC",
+        "bond_alloc": "#04BA71",
+        "cash_alloc": "#00008B",
+        "other_alloc": "#C966D8"
+      }
+    },
+    "market_cap_weightage": {
+      "large_cap": 69.06,
+      "mid_cap": 6.64,
+      "small_cap": 0,
+      "others_cap": 24.3,
+      "colorCodes": {
+        "large_cap": "#007BCC",
+        "mid_cap": "#04BA71",
+        "small_cap": "#00008B",
+        "others_cap": "#C966D8"
+      }
+    },
+    "concentration": {
+      "number_of_holding": 40,
+      "avg_market_cap": "\u20b92,30,850.01 Cr",
+      "top_10_stk_wt": "55.48",
+      "top_5_stk_wt": "32.36",
+      "top_3_sector_wt": "63.51"
+    }
+  },
+  "holdings": [
+    {
+      "name": "Net Receivables / (Payables)",
+      "sector": "",
+      "value": 134519000.0,
+      "weighting": 14.92
+    },
+    {
+      "name": "Divi's Laboratories Ltd",
+      "sector": "",
+      "value": 89134000.0,
+      "weighting": 9.88
+    },
+    {
+      "name": "Samvardhana Motherson International Ltd",
+      "sector": "",
+      "value": 55460000.0,
+      "weighting": 6.15
+    },
+    {
+      "name": "National Stock Exchange of India Ltd",
+      "sector": "",
+      "value": 51737000.0,
+      "weighting": 5.74
+    },
+    {
+      "name": "Torrent Pharmaceuticals Ltd",
+      "sector": "",
+      "value": 48479000.0,
+      "weighting": 5.38
+    },
+    {
+      "name": "Zydus Lifesciences Ltd",
+      "sector": "",
+      "value": 47035000.0,
+      "weighting": 5.22
+    },
+    {
+      "name": "Bosch Ltd",
+      "sector": "",
+      "value": 46356000.0,
+      "weighting": 5.14
+    },
+    {
+      "name": "Punjab National Bank",
+      "sector": "",
+      "value": 45939000.0,
+      "weighting": 5.09
+    },
+    {
+      "name": "Bharat Heavy Electricals Ltd",
+      "sector": "",
+      "value": 41201000.0,
+      "weighting": 4.57
+    },
+    {
+      "name": "Solar Industries India Ltd",
+      "sector": "",
+      "value": 39396000.0,
+      "weighting": 4.37
+    },
+    {
+      "name": "TVS Motor Co Ltd",
+      "sector": "",
+      "value": 35592000.0,
+      "weighting": 3.95
+    },
+    {
+      "name": "Titan Co Ltd",
+      "sector": "",
+      "value": 35287000.0,
+      "weighting": 3.91
+    },
+    {
+      "name": "Apollo Hospitals Enterprise Ltd",
+      "sector": "",
+      "value": 32557000.0,
+      "weighting": 3.61
+    },
+    {
+      "name": "State Bank of India",
+      "sector": "",
+      "value": 29436000.0,
+      "weighting": 3.26
+    },
+    {
+      "name": "Tech Mahindra Ltd Future Dec 26",
+      "sector": "",
+      "value": 27936000.0,
+      "weighting": 3.1
+    },
+    {
+      "name": "Future on Divi's Laboratories Ltd",
+      "sector": "",
+      "value": -27471000.0,
+      "weighting": 3.05
+    },
+    {
+      "name": "JSW Steel Ltd",
+      "sector": "",
+      "value": 26611000.0,
+      "weighting": 2.95
+    },
+    {
+      "name": "Eternal Ltd",
+      "sector": "",
+      "value": 26255000.0,
+      "weighting": 2.91
+    },
+    {
+      "name": "Adani Ports & Special Economic Zone Ltd",
+      "sector": "",
+      "value": 25956000.0,
+      "weighting": 2.88
+    },
+    {
+      "name": "Torrent Pharmaceuticals Ltd Future Dec 26",
+      "sector": "",
+      "value": -24216000.0,
+      "weighting": 2.69
+    },
+    {
+      "name": "Future on Kotak Mahindra Bank Ltd",
+      "sector": "",
+      "value": 23674000.0,
+      "weighting": 2.63
+    },
+    {
+      "name": "Union Bank of India Future Dec 26",
+      "sector": "",
+      "value": 22733000.0,
+      "weighting": 2.52
+    },
+    {
+      "name": "Vedanta Ltd",
+      "sector": "",
+      "value": 22564000.0,
+      "weighting": 2.5
+    },
+    {
+      "name": "Future on Zydus Lifesciences Ltd",
+      "sector": "",
+      "value": -20317000.0,
+      "weighting": 2.25
+    },
+    {
+      "name": "ABB India Ltd",
+      "sector": "",
+      "value": 18443000.0,
+      "weighting": 2.05
+    },
+    {
+      "name": "Future on Samvardhana Motherson International Ltd",
+      "sector": "",
+      "value": -16750000.0,
+      "weighting": 1.86
+    },
+    {
+      "name": "ICICI Bank Ltd",
+      "sector": "",
+      "value": 15644000.0,
+      "weighting": 1.73
+    },
+    {
+      "name": "Adani Energy Solutions Ltd",
+      "sector": "",
+      "value": 15075000.0,
+      "weighting": 1.67
+    },
+    {
+      "name": "Tata Motors Ltd",
+      "sector": "",
+      "value": 13835000.0,
+      "weighting": 1.53
+    },
+    {
+      "name": "Future on Bosch Ltd",
+      "sector": "",
+      "value": -13215000.0,
+      "weighting": 1.47
+    },
+    {
+      "name": "Future on Vodafone Idea Ltd",
+      "sector": "",
+      "value": 12501000.0,
+      "weighting": 1.39
+    },
+    {
+      "name": "Vedanta Ltd Future Dec 26",
+      "sector": "",
+      "value": -12146000.0,
+      "weighting": 1.35
+    },
+    {
+      "name": "Abb India Limited December 2026 Future",
+      "sector": "",
+      "value": 11851000.0,
+      "weighting": 1.31
+    },
+    {
+      "name": "Cenergy Holdings SA Future Dec 26",
+      "sector": "",
+      "value": 10013000.0,
+      "weighting": 1.11
+    },
+    {
+      "name": "Future on Apollo Hospitals Enterprise Ltd",
+      "sector": "",
+      "value": -9166000.0,
+      "weighting": 1.02
+    },
+    {
+      "name": "DLF Ltd",
+      "sector": "",
+      "value": 8601000.0,
+      "weighting": 0.95
+    },
+    {
+      "name": "Eternal Limited December 2026 Future",
+      "sector": "",
+      "value": 8232000.0,
+      "weighting": 0.91
+    },
+    {
+      "name": "Future on Tata Motors Ltd",
+      "sector": "",
+      "value": 6317000.0,
+      "weighting": 0.7
+    },
+    {
+      "name": "Future on Solar Industries India Ltd",
+      "sector": "",
+      "value": -6060000.0,
+      "weighting": 0.67
+    },
+    {
+      "name": "Clearing Corporation Of India Ltd",
+      "sector": "",
+      "value": 2800000.0,
+      "weighting": 0.31
+    },
+    {
+      "name": "Siemens Energy India Ltd",
+      "sector": "",
+      "value": 0.0,
+      "weighting": 0.0
+    },
+    {
+      "name": "Grasim Industries Ltd",
+      "sector": "",
+      "value": 0.0,
+      "weighting": 0.0
+    },
+    {
+      "name": "Bajaj Auto Ltd",
+      "sector": "",
+      "value": 0.0,
+      "weighting": 0.0
+    }
+  ]
+}
