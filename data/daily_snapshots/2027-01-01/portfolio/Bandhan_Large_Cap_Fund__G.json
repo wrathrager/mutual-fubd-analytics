@@ -1,0 +1,553 @@
+{
+  "summary": {
+    "asset_alloc": {
+      "equity_alloc": "99.86",
+      "bond_alloc": "0.00",
+      "cash_alloc": "0.14",
+      "other_alloc": "0.00",
+      "colorCodes": {
+        "equity_alloc": "#007BCC",
+        "bond_alloc": "#04BA71",
+        "cash_alloc": "#00008B",
+        "other_alloc": "#C966D8"
+      }
+    },
+    "market_cap_weightage": {
+      "large_cap": 81.41,
+      "mid_cap": 9.59,
+      "small_cap": 8.52,
+      "others_cap": 0.48,
+      "colorCodes": {
+        "large_cap": "#007BCC",
+        "mid_cap": "#04BA71",
+        "small_cap": "#00008B",
+        "others_cap": "#C966D8"
+      }
+    },
+    "concentration": {
+      "number_of_holding": 79,
+      "avg_market_cap": "\u20b93,57,070.47 Cr",
+      "top_10_stk_wt": "45.69",
+      "top_5_stk_wt": "30.72",
+      "top_3_sector_wt": "58.06"
+    }
+  },
+  "holdings": [
+    {
+      "name": "ICICI Bank Ltd",
+      "sector": "",
+      "value": 2275315000.0,
+      "weighting": 9.2
+    },
+    {
+      "name": "HDFC Bank Ltd",
+      "sector": "",
+      "value": 1976124000.0,
+      "weighting": 7.99
+    },
+    {
+      "name": "Reliance Industries Ltd",
+      "sector": "",
+      "value": 1454003000.0,
+      "weighting": 5.88
+    },
+    {
+      "name": "State Bank of India",
+      "sector": "",
+      "value": 1008360000.0,
+      "weighting": 4.08
+    },
+    {
+      "name": "Mahindra & Mahindra Ltd",
+      "sector": "",
+      "value": 885931000.0,
+      "weighting": 3.58
+    },
+    {
+      "name": "Infosys Ltd",
+      "sector": "",
+      "value": 813843000.0,
+      "weighting": 3.29
+    },
+    {
+      "name": "Larsen & Toubro Ltd",
+      "sector": "",
+      "value": 752531000.0,
+      "weighting": 3.04
+    },
+    {
+      "name": "Bharti Airtel Ltd",
+      "sector": "",
+      "value": 744717000.0,
+      "weighting": 3.01
+    },
+    {
+      "name": "Bajaj Finance Ltd",
+      "sector": "",
+      "value": 710629000.0,
+      "weighting": 2.87
+    },
+    {
+      "name": "NTPC Ltd",
+      "sector": "",
+      "value": 681048000.0,
+      "weighting": 2.75
+    },
+    {
+      "name": "Axis Bank Ltd",
+      "sector": "",
+      "value": 674339000.0,
+      "weighting": 2.73
+    },
+    {
+      "name": "Sun Pharmaceuticals Industries Ltd",
+      "sector": "",
+      "value": 652545000.0,
+      "weighting": 2.64
+    },
+    {
+      "name": "Eternal Ltd",
+      "sector": "",
+      "value": 608271000.0,
+      "weighting": 2.46
+    },
+    {
+      "name": "JSW Steel Ltd",
+      "sector": "",
+      "value": 451440000.0,
+      "weighting": 1.82
+    },
+    {
+      "name": "One97 Communications Ltd",
+      "sector": "",
+      "value": 429473000.0,
+      "weighting": 1.74
+    },
+    {
+      "name": "TVS Motor Co Ltd",
+      "sector": "",
+      "value": 402770000.0,
+      "weighting": 1.63
+    },
+    {
+      "name": "Bharat Electronics Ltd",
+      "sector": "",
+      "value": 390764000.0,
+      "weighting": 1.58
+    },
+    {
+      "name": "Kotak Mahindra Bank Ltd",
+      "sector": "",
+      "value": 359316000.0,
+      "weighting": 1.45
+    },
+    {
+      "name": "ITC Ltd",
+      "sector": "",
+      "value": 355021000.0,
+      "weighting": 1.44
+    },
+    {
+      "name": "Coforge Ltd",
+      "sector": "",
+      "value": 350771000.0,
+      "weighting": 1.42
+    },
+    {
+      "name": "SBI Life Insurance Co Ltd",
+      "sector": "",
+      "value": 348084000.0,
+      "weighting": 1.41
+    },
+    {
+      "name": "Divi's Laboratories Ltd",
+      "sector": "",
+      "value": 324121000.0,
+      "weighting": 1.31
+    },
+    {
+      "name": "Hindustan Unilever Ltd",
+      "sector": "",
+      "value": 324068000.0,
+      "weighting": 1.31
+    },
+    {
+      "name": "Grasim Industries Ltd",
+      "sector": "",
+      "value": 314627000.0,
+      "weighting": 1.27
+    },
+    {
+      "name": "Indian Hotels Co Ltd",
+      "sector": "",
+      "value": 298262000.0,
+      "weighting": 1.21
+    },
+    {
+      "name": "Tech Mahindra Ltd",
+      "sector": "",
+      "value": 294872000.0,
+      "weighting": 1.19
+    },
+    {
+      "name": "Shriram Finance Ltd",
+      "sector": "",
+      "value": 277767000.0,
+      "weighting": 1.12
+    },
+    {
+      "name": "Varun Beverages Ltd",
+      "sector": "",
+      "value": 262787000.0,
+      "weighting": 1.06
+    },
+    {
+      "name": "Tata Consultancy Services Ltd",
+      "sector": "",
+      "value": 253670000.0,
+      "weighting": 1.03
+    },
+    {
+      "name": "Pidilite Industries Ltd",
+      "sector": "",
+      "value": 238335000.0,
+      "weighting": 0.96
+    },
+    {
+      "name": "Trent Ltd",
+      "sector": "",
+      "value": 236991000.0,
+      "weighting": 0.96
+    },
+    {
+      "name": "Vedanta Aluminium Metal Ltd",
+      "sector": "",
+      "value": 230342000.0,
+      "weighting": 0.93
+    },
+    {
+      "name": "Dr Agarwal\u2019s Health Care Ltd",
+      "sector": "",
+      "value": 226359000.0,
+      "weighting": 0.92
+    },
+    {
+      "name": "GE Vernova T&D India Ltd",
+      "sector": "",
+      "value": 224275000.0,
+      "weighting": 0.91
+    },
+    {
+      "name": "Adani Ports & Special Economic Zone Ltd",
+      "sector": "",
+      "value": 224063000.0,
+      "weighting": 0.91
+    },
+    {
+      "name": "Apollo Hospitals Enterprise Ltd",
+      "sector": "",
+      "value": 223103000.0,
+      "weighting": 0.9
+    },
+    {
+      "name": "UltraTech Cement Ltd",
+      "sector": "",
+      "value": 211340000.0,
+      "weighting": 0.85
+    },
+    {
+      "name": "Godrej Properties Ltd",
+      "sector": "",
+      "value": 206988000.0,
+      "weighting": 0.84
+    },
+    {
+      "name": "Titan Co Ltd",
+      "sector": "",
+      "value": 201519000.0,
+      "weighting": 0.81
+    },
+    {
+      "name": "Craftsman Automation Ltd",
+      "sector": "",
+      "value": 191666000.0,
+      "weighting": 0.77
+    },
+    {
+      "name": "Cholamandalam Investment and Finance Co Ltd",
+      "sector": "",
+      "value": 191626000.0,
+      "weighting": 0.77
+    },
+    {
+      "name": "Lodha Developers Ltd",
+      "sector": "",
+      "value": 187007000.0,
+      "weighting": 0.76
+    },
+    {
+      "name": "Dhoot Transmission Ltd",
+      "sector": "",
+      "value": 164742000.0,
+      "weighting": 0.67
+    },
+    {
+      "name": "Glenmark Pharmaceuticals Ltd",
+      "sector": "",
+      "value": 159459000.0,
+      "weighting": 0.64
+    },
+    {
+      "name": "Jubilant Ingrevia Ltd Ordinary Shares",
+      "sector": "",
+      "value": 153302000.0,
+      "weighting": 0.62
+    },
+    {
+      "name": "Torrent Pharmaceuticals Ltd",
+      "sector": "",
+      "value": 145985000.0,
+      "weighting": 0.59
+    },
+    {
+      "name": "Adani Energy Solutions Ltd",
+      "sector": "",
+      "value": 141424000.0,
+      "weighting": 0.57
+    },
+    {
+      "name": "Eicher Motors Ltd",
+      "sector": "",
+      "value": 138828000.0,
+      "weighting": 0.56
+    },
+    {
+      "name": "Honasa Consumer Ltd",
+      "sector": "",
+      "value": 132645000.0,
+      "weighting": 0.54
+    },
+    {
+      "name": "Poonawalla Fincorp Ltd",
+      "sector": "",
+      "value": 131082000.0,
+      "weighting": 0.53
+    },
+    {
+      "name": "PhysicsWallah Ltd",
+      "sector": "",
+      "value": 128099000.0,
+      "weighting": 0.52
+    },
+    {
+      "name": "Billionbrains Garage Ventures Ltd",
+      "sector": "",
+      "value": 125085000.0,
+      "weighting": 0.51
+    },
+    {
+      "name": "Sona BLW Precision Forgings Ltd",
+      "sector": "",
+      "value": 124373000.0,
+      "weighting": 0.5
+    },
+    {
+      "name": "Shadowfax Technologies Ltd",
+      "sector": "",
+      "value": 120997000.0,
+      "weighting": 0.49
+    },
+    {
+      "name": "RBL Bank Ltd",
+      "sector": "",
+      "value": 120796000.0,
+      "weighting": 0.49
+    },
+    {
+      "name": "Hitachi Energy India Ltd Ordinary Shares",
+      "sector": "",
+      "value": 116704000.0,
+      "weighting": 0.47
+    },
+    {
+      "name": "Tata Consumer Products Ltd",
+      "sector": "",
+      "value": 116636000.0,
+      "weighting": 0.47
+    },
+    {
+      "name": "Amber Enterprises India Ltd Ordinary Shares",
+      "sector": "",
+      "value": 112862000.0,
+      "weighting": 0.46
+    },
+    {
+      "name": "MTAR Technologies Ltd",
+      "sector": "",
+      "value": 112491000.0,
+      "weighting": 0.45
+    },
+    {
+      "name": "AstraZeneca Pharma India Ltd",
+      "sector": "",
+      "value": 110487000.0,
+      "weighting": 0.45
+    },
+    {
+      "name": "Vishal Mega Mart Ltd",
+      "sector": "",
+      "value": 105967000.0,
+      "weighting": 0.43
+    },
+    {
+      "name": "Urban Co Ltd",
+      "sector": "",
+      "value": 105828000.0,
+      "weighting": 0.43
+    },
+    {
+      "name": "Bluestone Jewellery And Lifestyle Ltd",
+      "sector": "",
+      "value": 99973000.0,
+      "weighting": 0.4
+    },
+    {
+      "name": "Multi Commodity Exchange of India Ltd",
+      "sector": "",
+      "value": 95657000.0,
+      "weighting": 0.39
+    },
+    {
+      "name": "Triparty Repo Trp_011226",
+      "sector": "",
+      "value": 95653000.0,
+      "weighting": 0.39
+    },
+    {
+      "name": "Net Receivables/Payables",
+      "sector": "",
+      "value": -81509000.0,
+      "weighting": 0.33
+    },
+    {
+      "name": "Milky Mist Dairy Food Ltd",
+      "sector": "",
+      "value": 77527000.0,
+      "weighting": 0.31
+    },
+    {
+      "name": "Ethos Ltd",
+      "sector": "",
+      "value": 74022000.0,
+      "weighting": 0.3
+    },
+    {
+      "name": "Rentomojo Ltd",
+      "sector": "",
+      "value": 73159000.0,
+      "weighting": 0.3
+    },
+    {
+      "name": "Vedanta Power Ltd",
+      "sector": "",
+      "value": 71950000.0,
+      "weighting": 0.29
+    },
+    {
+      "name": "Cash Offsets For Shorts & Derivatives",
+      "sector": "",
+      "value": 61084158.0,
+      "weighting": 0.25
+    },
+    {
+      "name": "Net Current Assets",
+      "sector": "",
+      "value": -61084000.0,
+      "weighting": 0.25
+    },
+    {
+      "name": "Max Financial Services Ltd",
+      "sector": "",
+      "value": 59315000.0,
+      "weighting": 0.24
+    },
+    {
+      "name": "Jio Platforms Ltd",
+      "sector": "",
+      "value": 50281000.0,
+      "weighting": 0.2
+    },
+    {
+      "name": "EAAA India Alternatives Ltd",
+      "sector": "",
+      "value": 36612000.0,
+      "weighting": 0.15
+    },
+    {
+      "name": "Sterlite Technologies Ltd",
+      "sector": "",
+      "value": 28135000.0,
+      "weighting": 0.11
+    },
+    {
+      "name": "Cash Margin - Derivatives",
+      "sector": "",
+      "value": 20000000.0,
+      "weighting": 0.08
+    },
+    {
+      "name": "Cash Margin - Ccil",
+      "sector": "",
+      "value": 545000.0,
+      "weighting": 0.0
+    },
+    {
+      "name": "Cash / Bank Balance",
+      "sector": "",
+      "value": 425000.0,
+      "weighting": 0.0
+    },
+    {
+      "name": "Tata Motors Ltd",
+      "sector": "",
+      "value": 0.0,
+      "weighting": 0.0
+    },
+    {
+      "name": "Bajaj Finserv Ltd",
+      "sector": "",
+      "value": 0.0,
+      "weighting": 0.0
+    },
+    {
+      "name": "Asian Paints Ltd",
+      "sector": "",
+      "value": 0.0,
+      "weighting": 0.0
+    },
+    {
+      "name": "Canara HSBC Life Insurance Co Ltd",
+      "sector": "",
+      "value": 0.0,
+      "weighting": 0.0
+    },
+    {
+      "name": "KFin Technologies Ltd",
+      "sector": "",
+      "value": 0.0,
+      "weighting": 0.0
+    },
+    {
+      "name": "Ather Energy Ltd",
+      "sector": "",
+      "value": 0.0,
+      "weighting": 0.0
+    },
+    {
+      "name": "Cummins India Ltd",
+      "sector": "",
+      "value": 0.0,
+      "weighting": 0.0
+    }
+  ]
+}
