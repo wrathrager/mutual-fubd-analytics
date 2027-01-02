@@ -1,0 +1,325 @@
+{
+  "summary": {
+    "asset_alloc": {
+      "equity_alloc": "97.14",
+      "bond_alloc": "0.00",
+      "cash_alloc": "2.86",
+      "other_alloc": "0.00",
+      "colorCodes": {
+        "equity_alloc": "#007BCC",
+        "bond_alloc": "#04BA71",
+        "cash_alloc": "#00008B",
+        "other_alloc": "#C966D8"
+      }
+    },
+    "market_cap_weightage": {
+      "large_cap": 88.15,
+      "mid_cap": 8.99,
+      "small_cap": 5.95,
+      "others_cap": null,
+      "colorCodes": {
+        "large_cap": "#007BCC",
+        "mid_cap": "#04BA71",
+        "small_cap": "#00008B",
+        "others_cap": "#C966D8"
+      }
+    },
+    "concentration": {
+      "number_of_holding": 48,
+      "avg_market_cap": "\u20b94,36,280.13 Cr",
+      "top_10_stk_wt": "56.34",
+      "top_5_stk_wt": "37.40",
+      "top_3_sector_wt": "58.57"
+    }
+  },
+  "holdings": [
+    {
+      "name": "HDFC Bank Ltd",
+      "sector": "",
+      "value": 7901311000.0,
+      "weighting": 10.21
+    },
+    {
+      "name": "ICICI Bank Ltd",
+      "sector": "",
+      "value": 7721041000.0,
+      "weighting": 9.98
+    },
+    {
+      "name": "Bharti Airtel Ltd",
+      "sector": "",
+      "value": 4790533000.0,
+      "weighting": 6.19
+    },
+    {
+      "name": "Axis Bank Ltd",
+      "sector": "",
+      "value": 4450264000.0,
+      "weighting": 5.75
+    },
+    {
+      "name": "Reliance Industries Ltd",
+      "sector": "",
+      "value": 4085230000.0,
+      "weighting": 5.28
+    },
+    {
+      "name": "Larsen & Toubro Ltd",
+      "sector": "",
+      "value": 3887629000.0,
+      "weighting": 5.02
+    },
+    {
+      "name": "Mahindra & Mahindra Ltd",
+      "sector": "",
+      "value": 3075446000.0,
+      "weighting": 3.97
+    },
+    {
+      "name": "Infosys Ltd",
+      "sector": "",
+      "value": 3073126000.0,
+      "weighting": 3.97
+    },
+    {
+      "name": "Asian Paints Ltd",
+      "sector": "",
+      "value": 2426614000.0,
+      "weighting": 3.14
+    },
+    {
+      "name": "UltraTech Cement Ltd",
+      "sector": "",
+      "value": 2199372000.0,
+      "weighting": 2.84
+    },
+    {
+      "name": "NTPC Ltd",
+      "sector": "",
+      "value": 2129351000.0,
+      "weighting": 2.75
+    },
+    {
+      "name": "HDFC Life Insurance Co Ltd",
+      "sector": "",
+      "value": 2095894000.0,
+      "weighting": 2.71
+    },
+    {
+      "name": "SBI Life Insurance Co Ltd",
+      "sector": "",
+      "value": 2054333000.0,
+      "weighting": 2.65
+    },
+    {
+      "name": "Treps / Reverse Repo Investments",
+      "sector": "",
+      "value": 2005253000.0,
+      "weighting": 2.59
+    },
+    {
+      "name": "DLF Ltd",
+      "sector": "",
+      "value": 1750676000.0,
+      "weighting": 2.26
+    },
+    {
+      "name": "Hero MotoCorp Ltd",
+      "sector": "",
+      "value": 1737174000.0,
+      "weighting": 2.24
+    },
+    {
+      "name": "Kotak Mahindra Bank Ltd",
+      "sector": "",
+      "value": 1636578000.0,
+      "weighting": 2.11
+    },
+    {
+      "name": "Maruti Suzuki India Ltd",
+      "sector": "",
+      "value": 1601821000.0,
+      "weighting": 2.07
+    },
+    {
+      "name": "ITC Ltd",
+      "sector": "",
+      "value": 1355754000.0,
+      "weighting": 1.75
+    },
+    {
+      "name": "Cipla Ltd",
+      "sector": "",
+      "value": 1335882000.0,
+      "weighting": 1.73
+    },
+    {
+      "name": "Oil & Natural Gas Corp Ltd",
+      "sector": "",
+      "value": 1251393000.0,
+      "weighting": 1.62
+    },
+    {
+      "name": "Hyundai Motor India Ltd",
+      "sector": "",
+      "value": 1160040000.0,
+      "weighting": 1.5
+    },
+    {
+      "name": "Page Industries Ltd",
+      "sector": "",
+      "value": 1127051000.0,
+      "weighting": 1.46
+    },
+    {
+      "name": "Petronet LNG Ltd",
+      "sector": "",
+      "value": 1084424000.0,
+      "weighting": 1.4
+    },
+    {
+      "name": "Hindustan Aeronautics Ltd Ordinary Shares",
+      "sector": "",
+      "value": 1046338000.0,
+      "weighting": 1.35
+    },
+    {
+      "name": "GAIL (India) Ltd",
+      "sector": "",
+      "value": 961663000.0,
+      "weighting": 1.24
+    },
+    {
+      "name": "Power Grid Corp Of India Ltd",
+      "sector": "",
+      "value": 839250000.0,
+      "weighting": 1.08
+    },
+    {
+      "name": "Bharat Petroleum Corp Ltd",
+      "sector": "",
+      "value": 730407000.0,
+      "weighting": 0.94
+    },
+    {
+      "name": "Life Insurance Corporation of India",
+      "sector": "",
+      "value": 726218000.0,
+      "weighting": 0.94
+    },
+    {
+      "name": "Sun Pharmaceuticals Industries Ltd",
+      "sector": "",
+      "value": 675318000.0,
+      "weighting": 0.87
+    },
+    {
+      "name": "InterGlobe Aviation Ltd",
+      "sector": "",
+      "value": 671117000.0,
+      "weighting": 0.87
+    },
+    {
+      "name": "State Bank of India",
+      "sector": "",
+      "value": 640162000.0,
+      "weighting": 0.83
+    },
+    {
+      "name": "Info Edge (India) Ltd",
+      "sector": "",
+      "value": 610838000.0,
+      "weighting": 0.79
+    },
+    {
+      "name": "Shree Cement Ltd",
+      "sector": "",
+      "value": 567167000.0,
+      "weighting": 0.73
+    },
+    {
+      "name": "United Spirits Ltd",
+      "sector": "",
+      "value": 544748000.0,
+      "weighting": 0.7
+    },
+    {
+      "name": "Trent Ltd",
+      "sector": "",
+      "value": 470553000.0,
+      "weighting": 0.61
+    },
+    {
+      "name": "Tata Motors Ltd",
+      "sector": "",
+      "value": 412574000.0,
+      "weighting": 0.53
+    },
+    {
+      "name": "ICICI Life Insurance Ltd",
+      "sector": "",
+      "value": 359377000.0,
+      "weighting": 0.46
+    },
+    {
+      "name": "Indus Towers Ltd Ordinary Shares",
+      "sector": "",
+      "value": 325677000.0,
+      "weighting": 0.42
+    },
+    {
+      "name": "Swiggy Ltd",
+      "sector": "",
+      "value": 298566000.0,
+      "weighting": 0.39
+    },
+    {
+      "name": "Procter & Gamble Hygiene and Health Care Ltd",
+      "sector": "",
+      "value": 277648000.0,
+      "weighting": 0.36
+    },
+    {
+      "name": "Bank of Baroda",
+      "sector": "",
+      "value": 273632000.0,
+      "weighting": 0.35
+    },
+    {
+      "name": "Indian Oil Corp Ltd",
+      "sector": "",
+      "value": 266400000.0,
+      "weighting": 0.34
+    },
+    {
+      "name": "Cash Margin",
+      "sector": "",
+      "value": 250000000.0,
+      "weighting": 0.32
+    },
+    {
+      "name": "Avenue Supermarts Ltd",
+      "sector": "",
+      "value": 207161000.0,
+      "weighting": 0.27
+    },
+    {
+      "name": "Colgate-Palmolive (India) Ltd",
+      "sector": "",
+      "value": 177316000.0,
+      "weighting": 0.23
+    },
+    {
+      "name": "Hindustan Petroleum Corp Ltd",
+      "sector": "",
+      "value": 173700000.0,
+      "weighting": 0.22
+    },
+    {
+      "name": "Net Receivables/Payables",
+      "sector": "",
+      "value": -39262000.0,
+      "weighting": 0.05
+    }
+  ]
+}
